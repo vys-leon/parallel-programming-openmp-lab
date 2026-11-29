@@ -1,15 +1,3 @@
-/*
- * Задача 1. Вычисление числа pi методом Монте-Карло (OpenMP).
- *
- * Случайно выбираем точку в квадрате [-1, 1] x [-1, 1] (сторона 2) и
- * проверяем, попала ли она во вписанную единичную окружность.
- * Доля попаданий стремится к pi/4, поэтому pi ~= 4 * hits / N.
- *
- * Сборка:  gcc -O2 -fopenmp task1_pi.c -o task1_pi
- * Запуск:  ./task1_pi N [threads]
- *          если threads не задан, берётся OMP_NUM_THREADS.
- * Вывод (одна строка): N threads pi error time_sec
- */
 #include <math.h>
 #include <omp.h>
 #include <stdio.h>
